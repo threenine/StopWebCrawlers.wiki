@@ -19,3 +19,8 @@ Essentially the plugin will parse each individual request to the website, check 
 
 Absolutely!  The best way to eliminate referrer spam is to ensure everyone has easy and inexpensive access to the protection.
 
+Contributions
+
+If you have a few ideas for the product and would like to contribute just let us know
+
+If this project has helped you and you would like to share the love and buy us coffee you can [Donate via PayPal](https://www.paypal.me/geekiam)or buy something from our [Amazon wish list](https://www.amazon.co.uk/registry/wishlist/3VBBD36KEPLO1?tag=threeninecons-21)
